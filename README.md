@@ -306,6 +306,7 @@ src/
 │   └── compose.ts    # batch and pipe
 └── functions/        # one file per category: schema + implementation + examples
 tests/unit/           # registry contract, server, cli, and one suite per category
+website/              # landing page, a separate npm project (Vite + React + p5.js); see website/README.md
 ```
 
 To add a function, see [docs/adding_functions.md](docs/adding_functions.md). Architecture notes are in [docs/architecture.md](docs/architecture.md) and testing patterns in [docs/testing.md](docs/testing.md).
