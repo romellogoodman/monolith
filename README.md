@@ -1,5 +1,7 @@
 # Monolith
 
+> **Archived, December 2026.** This project is no longer maintained. Known issues remain, including out-of-date dependencies and regular expressions that can hang the `regex/*` functions.
+
 Deterministic utility functions for AI agents: **123 pure, tested functions** across 13 categories, exposed through **two surfaces that share one registry**, an MCP stdio server and a POSIX-style CLI. Same binary. Same function definitions. Same result for the same input, every time, on every host.
 
 Agents call tested functions instead of regenerating them: string case conversion, slugs, hashing, base64, JSON/YAML/CSV/XML conversion, UTC date arithmetic, correct rounding, JMESPath queries, JSON diff/patch, semver ranges, path and URL manipulation, regex testing, color math, and more.
